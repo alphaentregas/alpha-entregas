@@ -1366,4 +1366,52 @@ nav a{
 
     }
 
+/* ===========================
+      HERO MOBILE
+=========================== */
+
+.hero{
+
+    background-image:url("imagens/hero-mobile.jpg.png");
+
+    background-position:center;
+
+    background-size:cover;
+
+    background-repeat:no-repeat;
+
+}
+
+.logo img{
+
+    height:55px;
+
+}
+
+.hero-texto{
+
+    max-width:100%;
+
+    margin:0;
+
+    padding:0 25px;
+
+}
+
+.hero h1{
+
+    font-size:48px;
+
+    line-height:1.15;
+
+}
+
+.hero p{
+
+    font-size:20px;
+
+    line-height:1.7;
+
+ }
+
 }
